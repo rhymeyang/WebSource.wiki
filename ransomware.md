@@ -8,3 +8,6 @@
 ## Use
 
 + [Number of common IT security vulnerabilities and exposures (CVEs) worldwide from 2009 to 2024 YTD](https://www.statista.com/statistics/500755/worldwide-common-vulnerabilities-and-exposures/)
++ [Root causes of ransomware attacks in worldwide organizations as of March 2023, by industry](https://www.statista.com/statistics/1385289/cause-ransomware-attacks-by-industry/)
++ [Methods for restoring data after ransomware attacks in worldwide organizations as of March 2023, by country](https://www.statista.com/statistics/1385441/ransomware-data-restore-method-global-by-country/)
++ 
